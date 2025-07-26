@@ -296,10 +296,26 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 If you find this work useful, please cite our paper:
 
 ```bibtex
-@inproceedings{luo2025tree,
-    title={Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models},
-    author={Ziyang Luo, Kaixin Li, Hongzhan Lin, Yuchen Tian, Mohan Kankanhalli, Jing Ma},
-    booktitle={Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL)},
-    year={2025}
+@inproceedings{luo-etal-2025-tree,
+    title = "Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models",
+    author = "Luo, Ziyang  and
+      Li, Kaixin  and
+      Lin, Hongzhan  and
+      Tian, Yuchen  and
+      Kankanhalli, Mohan  and
+      Ma, Jing",
+    editor = "Che, Wanxiang  and
+      Nabende, Joyce  and
+      Shutova, Ekaterina  and
+      Pilehvar, Mohammad Taher",
+    booktitle = "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    month = jul,
+    year = "2025",
+    address = "Vienna, Austria",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.acl-long.14/",
+    pages = "297--316",
+    ISBN = "979-8-89176-251-0",
+    abstract = "Data synthesis has become a crucial research area in large language models (LLMs), especially for generating high-quality instruction fine-tuning data to enhance downstream performance. In code generation, a key application of LLMs, manual annotation of code instruction data is costly. Recent methods, such as Code Evol-Instruct and OSS-Instruct, leverage LLMs to synthesize large-scale code instruction data, significantly improving LLM coding capabilities. However, these approaches face limitations due to unidirectional synthesis and randomness-driven generation, which restrict data quality and diversity. To overcome these challenges, we introduce Tree-of-Evolution (ToE), a novel framework that models code instruction synthesis process with a tree structure, exploring multiple evolutionary paths to alleviate the constraints of unidirectional generation. Additionally, we propose optimization-driven evolution, which refines each generation step based on the quality of the previous iteration. Experimental results across five widely-used coding benchmarks{---}HumanEval, MBPP, EvalPlus, LiveCodeBench, and BigCodeBench{---}demonstrate that base models fine-tuned on just 75k data synthesized by our method achieve comparable or superior performance to the state-of-the-art open-weight Code LLM, Qwen2.5-Coder-Instruct, which was fine-tuned on millions of samples."
 }
 ```
